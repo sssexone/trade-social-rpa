@@ -1,0 +1,12 @@
+{
+  "name": "trade-social-rpa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "外贸社媒 RPA 浏览器版 + WhatsApp 聚合客服 / AI 接管 / 防飞单系统",
+  "scripts": {
+    "dev:server": "pnpm --filter server dev",
+    "dev:web": "pnpm --filter web dev",
+    "build": "pnpm --filter server build && pnpm --filter web build",
+    "start": "pnpm --filter server start"
+  }
+}
